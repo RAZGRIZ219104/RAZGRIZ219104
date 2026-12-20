@@ -107,7 +107,7 @@ In the game, your squadron becomes known as the **Razgriz**, the demons of an ol
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAZGRIZ219104&layout=compact&langs_count=8&hide_border=true&bg_color=0c0c0c&title_color=9dff8e&text_color=e6e6e6" height="170" alt="Most used languages" />
+<img src="./assets/languages.svg" width="460" alt="Languages across my public and private repos, by number of repos: JavaScript 43, TypeScript 40, Python 34, Solidity 7, Rust 7, C++ 2" />
 
 </div>
 

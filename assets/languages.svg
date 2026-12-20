@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="270" viewBox="0 0 460 270" role="img" aria-labelledby="t d">
+<title id="t">Languages across my repos</title>
+<desc id="d">JavaScript in 43 repos, TypeScript in 40 repos, Python in 34 repos, Solidity in 7 repos, Rust in 7 repos, C++ in 2 repos. Public and private repos.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.title{font-size:18px;font-weight:700;fill:#9dff8e}.sub{font-size:11.5px;fill:#8b949e}
+.name{font-size:13px;font-weight:600;fill:#e6e6e6}.num{font-size:12px;fill:#8b949e}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow .9s ease-out both}
+.row{animation:fade .5s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+<rect width="460" height="270" rx="10" fill="#0c0c0c"/>
+<text class="title" x="25" y="38">Languages across my repos</text>
+<text class="sub" x="25" y="59">Public + private repos · number of repos using each language</text>
+<g class="row" style="animation-delay:0.00s">
+<text class="name" x="25" y="92">JavaScript</text>
+<rect x="128" y="82" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.00s" x="128" y="82" width="230" height="10" rx="5" fill="#f1e05a"/>
+<text class="num" x="370" y="92">43 repos</text>
+</g>
+<g class="row" style="animation-delay:0.12s">
+<text class="name" x="25" y="121">TypeScript</text>
+<rect x="128" y="111" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.12s" x="128" y="111" width="214" height="10" rx="5" fill="#3178c6"/>
+<text class="num" x="370" y="121">40 repos</text>
+</g>
+<g class="row" style="animation-delay:0.24s">
+<text class="name" x="25" y="150">Python</text>
+<rect x="128" y="140" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.24s" x="128" y="140" width="182" height="10" rx="5" fill="#3572A5"/>
+<text class="num" x="370" y="150">34 repos</text>
+</g>
+<g class="row" style="animation-delay:0.36s">
+<text class="name" x="25" y="179">Solidity</text>
+<rect x="128" y="169" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.36s" x="128" y="169" width="37" height="10" rx="5" fill="#AA6746"/>
+<text class="num" x="370" y="179">7 repos</text>
+</g>
+<g class="row" style="animation-delay:0.48s">
+<text class="name" x="25" y="208">Rust</text>
+<rect x="128" y="198" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.48s" x="128" y="198" width="37" height="10" rx="5" fill="#dea584"/>
+<text class="num" x="370" y="208">7 repos</text>
+</g>
+<g class="row" style="animation-delay:0.60s">
+<text class="name" x="25" y="237">C++</text>
+<rect x="128" y="227" width="230" height="10" rx="5" fill="#1b1b1b"/>
+<rect class="bar" style="animation-delay:0.60s" x="128" y="227" width="11" height="10" rx="5" fill="#f34b7d"/>
+<text class="num" x="370" y="237">2 repos</text>
+</g>
+</svg>
