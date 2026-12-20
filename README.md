@@ -115,6 +115,7 @@ In the game, your squadron becomes known as the **Razgriz**, the demons of an ol
 
 <div align="center">
 
+<a href="https://cal.com/razgriz219104/30min"><img src="https://img.shields.io/badge/Book%20a%20call-30%20min-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=caldotcom&logoColor=9dff8e" alt="Book a 30-minute call" /></a>
 <a href="https://razgriz219104.github.io/#contact"><img src="https://img.shields.io/badge/Send%20me%20a%20message-contact%20form-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=maildotru&logoColor=9dff8e" alt="Send me a message" /></a>
 <a href="https://razgriz219104.github.io/"><img src="https://img.shields.io/badge/Full%20portfolio-open-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=githubpages&logoColor=9dff8e" alt="Full portfolio" /></a>
 
