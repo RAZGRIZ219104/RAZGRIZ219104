@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0c0c0c,100:1c4a26&text=RAZGRIZ&fontColor=9dff8e&fontSize=86&fontAlignY=36&animation=fadeIn" width="100%" alt="RAZGRIZ" />
-
 <a href="https://razgriz219104.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=2800&pause=1000&color=9DFF8E&center=true&vCenter=true&width=760&height=50&lines=Senior+Full+Stack+%2F+Web3+Developer;Standing+where+AI+meets+blockchain;Wallets+%C2%B7+Smart+contracts+%C2%B7+Web3+games;Bittensor+miner+%C2%B7+Crypto+trader;Callsign%3A+RAZGRIZ" alt="Senior Full Stack / Web3 Developer · Standing where AI meets blockchain" />
+  <img src="./assets/hero.svg" width="100%" alt="RAZGRIZ · Connecting the world, building a brighter tomorrow · Senior Full Stack / Web3 Developer · Standing where AI meets blockchain" />
 </a>
 
 <br/>
 
-<a href="https://razgriz219104.github.io/"><img src="https://img.shields.io/badge/Portfolio-visit-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=githubpages&logoColor=9dff8e" alt="Portfolio" /></a>
-<a href="https://razgriz219104.github.io/#updates"><img src="https://img.shields.io/badge/Blog-read-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=rss&logoColor=9dff8e" alt="Blog" /></a>
-<a href="https://razgriz219104.github.io/#contact"><img src="https://img.shields.io/badge/Status-available%20for%20freelance-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=statuspage&logoColor=9dff8e" alt="Available for freelance" /></a>
+<a href="https://razgriz219104.github.io/"><img src="https://img.shields.io/badge/Portfolio-visit-2563eb?style=for-the-badge&labelColor=060c1f&logo=githubpages&logoColor=8ec5ff" alt="Portfolio" /></a>
+<a href="https://razgriz219104.github.io/#updates"><img src="https://img.shields.io/badge/Blog-read-2563eb?style=for-the-badge&labelColor=060c1f&logo=rss&logoColor=8ec5ff" alt="Blog" /></a>
+<a href="https://razgriz219104.github.io/#contact"><img src="https://img.shields.io/badge/Status-available%20for%20freelance-2563eb?style=for-the-badge&labelColor=060c1f&logo=statuspage&logoColor=8ec5ff" alt="Available for freelance" /></a>
 
 </div>
 
@@ -71,7 +69,7 @@ I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience.
 
 <div align="center">
 
-<a href="https://razgriz219104.github.io/#portfolio"><img src="https://img.shields.io/badge/See%20the%20projects%20with%20screenshots-%E2%86%92-9dff8e?style=for-the-badge&labelColor=0c0c0c" alt="See the projects with screenshots" /></a>
+<a href="https://razgriz219104.github.io/#portfolio"><img src="https://img.shields.io/badge/See%20the%20projects%20with%20screenshots-%E2%86%92-2563eb?style=for-the-badge&labelColor=060c1f" alt="See the projects with screenshots" /></a>
 
 </div>
 
@@ -82,7 +80,7 @@ I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience.
 
 ## Why the callsign RAZGRIZ?
 
-<img align="left" width="170" src="https://razgriz219104.github.io/images/pictures/razgriz-emblem-hd.webp" alt="The Ghosts of Razgriz squadron emblem" />
+<img align="left" width="210" src="./assets/emblem.svg" alt="The Ghosts of Razgriz: Razgriz Air Command Squadron patch" />
 
 **Ace Combat 5: Squadron Leader** was the first PS2 game I ever played. My dad bought it for me when I was a kid, and I fell in love with it.
 
@@ -115,10 +113,10 @@ In the game, your squadron becomes known as the **Razgriz**, the demons of an ol
 
 <div align="center">
 
-<a href="https://cal.com/razgriz219104/30min"><img src="https://img.shields.io/badge/Book%20a%20call-30%20min-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=caldotcom&logoColor=9dff8e" alt="Book a 30-minute call" /></a>
-<a href="https://razgriz219104.github.io/#contact"><img src="https://img.shields.io/badge/Send%20me%20a%20message-contact%20form-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=maildotru&logoColor=9dff8e" alt="Send me a message" /></a>
-<a href="https://razgriz219104.github.io/"><img src="https://img.shields.io/badge/Full%20portfolio-open-9dff8e?style=for-the-badge&labelColor=0c0c0c&logo=githubpages&logoColor=9dff8e" alt="Full portfolio" /></a>
+<a href="https://cal.com/razgriz219104/30min"><img src="https://img.shields.io/badge/Book%20a%20call-30%20min-e11d2e?style=for-the-badge&labelColor=060c1f&logo=caldotcom&logoColor=ffffff" alt="Book a 30-minute call" /></a>
+<a href="https://razgriz219104.github.io/#contact"><img src="https://img.shields.io/badge/Send%20me%20a%20message-contact%20form-2563eb?style=for-the-badge&labelColor=060c1f&logo=maildotru&logoColor=8ec5ff" alt="Send me a message" /></a>
+<a href="https://razgriz219104.github.io/"><img src="https://img.shields.io/badge/Full%20portfolio-open-2563eb?style=for-the-badge&labelColor=060c1f&logo=githubpages&logoColor=8ec5ff" alt="Full portfolio" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1c4a26,100:0c0c0c&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
