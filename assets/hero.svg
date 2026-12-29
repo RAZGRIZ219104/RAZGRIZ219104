@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930" role="img" aria-labelledby="t d">
 <title id="t">RAZGRIZ</title>
-<desc id="d">RAZGRIZ. Connecting the world, building a brighter tomorrow. Senior Full Stack / Web3 Developer. Standing where AI meets blockchain. Wallets · Smart contracts · Web3 games. Bittensor miner · Crypto trader. Callsign: RAZGRIZ.</desc>
+<desc id="d">RAZGRIZ. Connecting the world, building a brighter tomorrow. Senior Full Stack / Web3 Developer. AI Agent Engineer · LLMs · ML models. Standing where AI meets blockchain. Wallets · Smart contracts · Web3 games. Bittensor miner · Crypto trader. Callsign: RAZGRIZ.</desc>
 <defs>
 <clipPath id="card"><rect width="1600" height="930" rx="30"/></clipPath>
 <clipPath id="patch"><circle cx="165" cy="800" r="112"/></clipPath>
@@ -12,9 +12,9 @@
 <filter id="halo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
 </defs>
 <style>
-.role{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif;font-size:50px;font-weight:700;letter-spacing:1.5px;fill:#f2f6ff;opacity:0;animation:role 17.5s infinite}
+.role{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif;font-size:50px;font-weight:700;letter-spacing:1.5px;fill:#f2f6ff;opacity:0;animation:role 21.0s infinite}
 .r0{opacity:1}
-@keyframes role{0%{opacity:0;transform:translateY(18px)}3%{opacity:1;transform:translateY(0)}17%{opacity:1;transform:translateY(0)}20%{opacity:0;transform:translateY(-18px)}100%{opacity:0;transform:translateY(-18px)}}
+@keyframes role{0%{opacity:0;transform:translateY(18px)}2.5%{opacity:1;transform:translateY(0)}14.17%{opacity:1;transform:translateY(0)}16.67%{opacity:0;transform:translateY(-18px)}100%{opacity:0;transform:translateY(-18px)}}
 @media (prefers-reduced-motion:reduce){.role{animation:none}}
 </style>
 <g clip-path="url(#card)">
@@ -86,10 +86,11 @@
 <rect x="0" y="670" width="1600" height="131" fill="url(#fade)"/>
 <rect x="318" y="838" width="6" height="56" rx="3" fill="#e11d2e"/>
 <text class="role r0" style="animation-delay:0.0s" x="346" y="884">Senior Full Stack / Web3 Developer</text>
-<text class="role r1" style="animation-delay:3.5s" x="346" y="884">Standing where AI meets blockchain</text>
-<text class="role r2" style="animation-delay:7.0s" x="346" y="884">Wallets · Smart contracts · Web3 games</text>
-<text class="role r3" style="animation-delay:10.5s" x="346" y="884">Bittensor miner · Crypto trader</text>
-<text class="role r4" style="animation-delay:14.0s" x="346" y="884">Callsign: RAZGRIZ</text>
+<text class="role r1" style="animation-delay:3.5s" x="346" y="884">AI Agent Engineer · LLMs · ML models</text>
+<text class="role r2" style="animation-delay:7.0s" x="346" y="884">Standing where AI meets blockchain</text>
+<text class="role r3" style="animation-delay:10.5s" x="346" y="884">Wallets · Smart contracts · Web3 games</text>
+<text class="role r4" style="animation-delay:14.0s" x="346" y="884">Bittensor miner · Crypto trader</text>
+<text class="role r5" style="animation-delay:17.5s" x="346" y="884">Callsign: RAZGRIZ</text>
 </g>
 <circle cx="165" cy="800" r="128" fill="#e11d2e" filter="url(#halo)"><animate attributeName="opacity" values=".3;.6;.3" dur="4s" repeatCount="indefinite"/></circle>
 <circle cx="165" cy="800" r="122" fill="#040a1c"/>

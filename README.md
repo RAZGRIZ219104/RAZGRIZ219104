@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://razgriz219104.github.io/">
-  <img src="./assets/hero.svg" width="100%" alt="RAZGRIZ · Connecting the world, building a brighter tomorrow · Senior Full Stack / Web3 Developer · Standing where AI meets blockchain" />
+  <img src="./assets/hero.svg" width="100%" alt="RAZGRIZ · Connecting the world, building a brighter tomorrow · Senior Full Stack / Web3 Developer · AI Agent Engineer · Standing where AI meets blockchain" />
 </a>
 
 <br/>
@@ -14,14 +14,33 @@
 
 ## About me
 
-I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience. Today I stand **where AI meets blockchain**: from multi-chain wallets, smart contracts and Web3 games to an AI/blockchain platform and Bittensor subnet mining, where machine learning runs on a decentralized network.
+I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience, and today an **AI agent engineer** too. I stand **where AI meets blockchain**: from multi-chain wallets, smart contracts and Web3 games to an AI/blockchain platform, AI agents that build and run my systems, and Bittensor subnet mining, where machine learning runs on a decentralized network.
 
 - 🛠️ I've worked as a frontend developer, lead developer and CTO
 - ⛓️ Web3 since 2020: a trading platform, an NFT marketplace, a lending protocol, an OTC trading platform, wallets and a game launcher
+- 🧠 AI: agent engineering, LLM integrations and ML models ([more below](#ai-agent-engineering))
 - 🤖 Now: Bittensor subnet mining and crypto trading
 - ✈️ Aviation enthusiast (the callsign gives it away)
 - 🌐 I speak Filipino, English, Japanese and Chinese
 - 📍 Los Angeles, US
+
+## AI agent engineering
+
+I've written about [what happens when a team trusts AI agents blindly](https://razgriz219104.github.io/#updates/the-ai-fired-me). I build with them the other way round: agents do the research, the code and the operations, tests and live results decide what is true, and anything risky waits for a human yes.
+
+<div align="center">
+
+<img src="./assets/agents.svg" width="100%" alt="How I build with AI agents. 1, Goal: I set the goal and what needs my yes. 2, Agents: they research, write code and run tools. 3, Proof: tests and live scores, not the agent's word. 4, Ship: bots and dashboards run 24/7 and report back. Then learn and repeat, with a human in the loop." />
+
+</div>
+
+| Area | What I do |
+|:--|:--|
+| 🧠 **Agent engineering** | Multi-step coding agents with sub-agents, background workers and tool access (Claude Code), with approval gates on every risky step |
+| 💬 **LLM applications** | AI chat and support built into production apps: 3 AI chat solutions integrated, average response time cut by 60% |
+| 📈 **ML models** | Forecasting models (LightGBM) scored live against other miners, and LoRA fine-tuning pipelines (PyTorch, Transformers), all packaged in Docker |
+| ⛓️ **Decentralized AI** | Bittensor subnet mining, where models and agents compete for rewards |
+| 👥 **AI team lead** | Led AI, blockchain and web teams (10 developers) on a platform with 7 AI modules and 50,000+ users |
 
 ## Tech stack
 
@@ -29,6 +48,10 @@ I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience.
   <tr>
     <td><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=ts,js,py,rust,cpp,cs,solidity,html,css" alt="TypeScript, JavaScript, Python, Rust, C++, C#, Solidity, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,pytorch,opencv,docker" alt="Python, PyTorch, OpenCV, Docker" /><br/><b>Claude Code · Hugging Face Transformers · LightGBM · LoRA</b></td>
   </tr>
   <tr>
     <td><b>Frontend &amp; desktop</b></td>
@@ -56,7 +79,7 @@ I'm a **Senior Full Stack / Web3 developer** with nearly a decade of experience.
 
 | When | Role | Where |
 |:--|:--|:--|
-| 2025 – now | **Bittensor Miner** | Self-employed · Bittensor subnet mining |
+| 2025 – now | **Bittensor Miner** | Self-employed · Bittensor subnet mining (decentralized AI) |
 | 2025 – now | **Crypto Trader** | Self-employed · Solana memecoin sniper |
 | 2024 – 2025 | **CTO** | Solar Enterprises · tymt, a Web3 game launcher |
 | 2024 | **Lead Web3 Developer** | LHQV · LHQV ICO |
